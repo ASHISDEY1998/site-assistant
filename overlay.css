@@ -1,0 +1,203 @@
+/* Overlay styles */
+#local-ai-bubble {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: #6b21a8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 999999;
+  transition: transform 0.2s;
+}
+
+#local-ai-bubble:hover {
+  transform: scale(1.1);
+}
+
+#local-ai-panel {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 380px;
+  height: 500px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  z-index: 999998;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+}
+
+.panel-header {
+  background: #6b21a8;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.panel-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.status-bar {
+  padding: 8px 16px;
+  background: #f3f4f6;
+  font-size: 12px;
+  color: #6b7280;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 85%;
+  word-wrap: break-word;
+}
+
+.message.user {
+  background: #6b21a8;
+  color: white;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #f3f4f6;
+  color: #1f2937;
+  align-self: flex-start;
+}
+
+.message.system {
+  background: #dbeafe;
+  color: #1e40af;
+  align-self: center;
+  font-size: 12px;
+}
+
+.message.error {
+  background: #fee2e2;
+  color: #991b1b;
+  align-self: center;
+  font-size: 12px;
+}
+
+.message.thinking {
+  display: flex;
+  gap: 4px;
+  padding: 12px;
+}
+
+.message.thinking .dot {
+  width: 8px;
+  height: 8px;
+  background: #6b21a8;
+  border-radius: 50%;
+  animation: thinking 1.4s infinite ease-in-out both;
+}
+
+.message.thinking .dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.message.thinking .dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes thinking {
+  0%, 80%, 100% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+.input-area {
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  gap: 8px;
+}
+
+.input-area select {
+  padding: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-area button {
+  padding: 8px 16px;
+  background: #6b21a8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input-area button:hover {
+  background: #581c87;
+}
+
+.actions {
+  padding: 8px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.actions button {
+  padding: 6px 10px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.actions button:hover {
+  background: #e5e7eb;
+}

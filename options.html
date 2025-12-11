@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopSense AI Settings</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #6b21a8;
+            font-size: 24px;
+        }
+
+        label {
+            display: block;
+            margin-top: 16px;
+            font-weight: 500;
+            color: #374151;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #6b21a8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        button:hover {
+            background: #581c87;
+        }
+
+        .status {
+            margin-top: 12px;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .status.success {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .status.error {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🛍️ ShopSense AI Settings</h1>
+    <form id="settings-form">
+        <label>Ollama Host URL:
+            <input type="text" id="ollama-host" placeholder="http://localhost:11434" />
+        </label>
+        <label>Model Name:
+            <input type="text" id="ollama-model" placeholder="llama2" />
+        </label>
+        <label>Max Tokens (higher = more detailed answers):
+            <input type="number" id="max-tokens" placeholder="512" min="128" max="2048" />
+        </label>
+        <button type="submit">Save Settings</button>
+    </form>
+    <div id="status" class="status" style="display:none;"></div>
+    <script src="options.js"></script>
+</body>
+
+</html>

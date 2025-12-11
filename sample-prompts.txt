@@ -1,0 +1,32 @@
+SAMPLE PROMPTS FOR LOCAL E-COM TRACKER
+
+=== PRICE ANALYSIS ===
+Product: {title}
+URL: {url}
+Price history: {date1}: {currency}{price1}, {date2}: {currency}{price2}, ...
+
+Provide a 3-sentence summary with min/max/avg prices, list any >10% drops, and suggest buy or wait.
+
+=== FEATURE COMPARISON ===
+Product: {title}
+Previous features: {feature1}, {feature2}, ...
+Current features: {feature1}, {feature3}, ...
+
+List added, removed, or changed features in 3-5 bullet points.
+
+=== EXPLAIN SELECTION ===
+Explain the following text in 3-5 sentences:
+
+"{selected_text}"
+
+=== CONTEXT-AWARE Q&A ===
+Context:
+Page summary: {page_summary}
+
+Relevant excerpts:
+[1] {chunk1}
+[2] {chunk2}
+
+Question: {user_question}
+
+Answer concisely in 3-6 sentences.
